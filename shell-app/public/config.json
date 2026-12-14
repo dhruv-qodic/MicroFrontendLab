@@ -1,0 +1,6 @@
+{
+    "environment": "development",
+    "remotes": {
+        "assetApp": "http://localhost:5001/remoteEntry.js"
+    }
+}
