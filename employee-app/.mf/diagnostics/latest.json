@@ -1,10 +1,10 @@
 {
   "latestErrorEvent": {
     "code": "TYPE-001",
-    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"\\\"C:\\\\\\\\Users\\\\\\\\dhruv.QODIC\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Author Software\\\\\\\\nvm\\\\\\\\installs\\\\\\\\v20.20.2\\\\\\\\node.exe\\\" C:\\\\Users\\\\dhruv.QODIC\\\\MicroFrontendLab\\\\employee-app\\\\node_modules\\\\typescript\\\\bin\\\\tsc --project C:\\\\Users\\\\dhruv.QODIC\\\\MicroFrontendLab\\\\employee-app\\\\node_modules\\\\.federation\\\\tsconfig.a58760b43f18716d030b42a115dbcbaa.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
+    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"\\\"C:\\\\\\\\Users\\\\\\\\dhruv.QODIC\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Author Software\\\\\\\\nvm\\\\\\\\installs\\\\\\\\v20.20.2\\\\\\\\node.exe\\\" C:\\\\Users\\\\dhruv.QODIC\\\\MicroFrontendLab\\\\employee-app\\\\node_modules\\\\typescript\\\\bin\\\\tsc --project C:\\\\Users\\\\dhruv.QODIC\\\\MicroFrontendLab\\\\employee-app\\\\node_modules\\\\.federation\\\\tsconfig.fe348c45ac88fb122465dbe6d4c3965b.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
     "args": {
-      "cmd": "\"C:\\\\Users\\\\dhruv.QODIC\\\\AppData\\\\Local\\\\Author Software\\\\nvm\\\\installs\\\\v20.20.2\\\\node.exe\" C:\\Users\\dhruv.QODIC\\MicroFrontendLab\\employee-app\\node_modules\\typescript\\bin\\tsc --project C:\\Users\\dhruv.QODIC\\MicroFrontendLab\\employee-app\\node_modules\\.federation\\tsconfig.a58760b43f18716d030b42a115dbcbaa.json"
+      "cmd": "\"C:\\\\Users\\\\dhruv.QODIC\\\\AppData\\\\Local\\\\Author Software\\\\nvm\\\\installs\\\\v20.20.2\\\\node.exe\" C:\\Users\\dhruv.QODIC\\MicroFrontendLab\\employee-app\\node_modules\\typescript\\bin\\tsc --project C:\\Users\\dhruv.QODIC\\MicroFrontendLab\\employee-app\\node_modules\\.federation\\tsconfig.fe348c45ac88fb122465dbe6d4c3965b.json"
     },
-    "timestamp": 1797317534464
+    "timestamp": 1797255290405
   }
 }

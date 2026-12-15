@@ -1,10 +1,10 @@
 {
   "latestErrorEvent": {
     "code": "TYPE-001",
-    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"\\\"C:\\\\\\\\Users\\\\\\\\dhruv.QODIC\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Author Software\\\\\\\\nvm\\\\\\\\installs\\\\\\\\v20.20.2\\\\\\\\node.exe\\\" C:\\\\Users\\\\dhruv.QODIC\\\\MicroFrontendLab\\\\asset-app\\\\node_modules\\\\typescript\\\\bin\\\\tsc --project C:\\\\Users\\\\dhruv.QODIC\\\\MicroFrontendLab\\\\asset-app\\\\node_modules\\\\.federation\\\\tsconfig.b06ff54a1f1972078a53cf58bc24895e.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
+    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"\\\"C:\\\\\\\\Users\\\\\\\\dhruv.QODIC\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Author Software\\\\\\\\nvm\\\\\\\\installs\\\\\\\\v20.20.2\\\\\\\\node.exe\\\" C:\\\\Users\\\\dhruv.QODIC\\\\MicroFrontendLab\\\\asset-app\\\\node_modules\\\\typescript\\\\bin\\\\tsc --project C:\\\\Users\\\\dhruv.QODIC\\\\MicroFrontendLab\\\\asset-app\\\\node_modules\\\\.federation\\\\tsconfig.eaf18d6b80dc2f804a0d5c9b63c9b60e.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
     "args": {
-      "cmd": "\"C:\\\\Users\\\\dhruv.QODIC\\\\AppData\\\\Local\\\\Author Software\\\\nvm\\\\installs\\\\v20.20.2\\\\node.exe\" C:\\Users\\dhruv.QODIC\\MicroFrontendLab\\asset-app\\node_modules\\typescript\\bin\\tsc --project C:\\Users\\dhruv.QODIC\\MicroFrontendLab\\asset-app\\node_modules\\.federation\\tsconfig.b06ff54a1f1972078a53cf58bc24895e.json"
+      "cmd": "\"C:\\\\Users\\\\dhruv.QODIC\\\\AppData\\\\Local\\\\Author Software\\\\nvm\\\\installs\\\\v20.20.2\\\\node.exe\" C:\\Users\\dhruv.QODIC\\MicroFrontendLab\\asset-app\\node_modules\\typescript\\bin\\tsc --project C:\\Users\\dhruv.QODIC\\MicroFrontendLab\\asset-app\\node_modules\\.federation\\tsconfig.eaf18d6b80dc2f804a0d5c9b63c9b60e.json"
     },
-    "timestamp": 1797317709687
+    "timestamp": 1797255272389
   }
 }
